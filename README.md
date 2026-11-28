@@ -70,6 +70,10 @@ Full list of public repositories on [GitHub](https://github.com/juancaylai?tab=r
 
 </div>
 
+The cards above show **public activity only**: 3 public repos, 71 commits and 75 contributions in the last 12 months. GitHub's public API cannot see private repositories.
+
+**Full repo history (Nov 2026):** 10 repositories, ~470 commits on default branches. Most Python work is private — `App-web-cayla` alone holds 269 commits.
+
 ## Contact
 
 Open to collaboration, code review, and Python/backend opportunities.
