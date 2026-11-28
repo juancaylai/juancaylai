@@ -65,7 +65,7 @@ Full list of public repositories on [GitHub](https://github.com/juancaylai?tab=r
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=juancaylai&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&bg_color=0d1117" alt="GitHub statistics for Juan Ignacio Cayla" />
+<img src="https://github-readme-stats.vercel.app/api?username=juancaylai&show_icons=true&theme=tokyonight&hide_border=true&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&bg_color=0d1117" alt="GitHub statistics for Juan Ignacio Cayla" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juancaylai&layout=compact&theme=tokyonight&hide_border=true&title_color=58a6ff&text_color=c9d1d9&bg_color=0d1117" alt="Most used languages" />
 
 </div>
